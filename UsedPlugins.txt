@@ -1,0 +1,58 @@
+# Project: Gestway-Avocat
+# Stack: WordPress / Blocksy / Elementor
+
+---
+CORE & DESIGN
+---
+1. Blocksy Companion
+   - Extends the core functionality of the Blocksy theme.
+   - Used for: Header/Footer builder and advanced typography settings.
+
+2. Elementor Website Builder
+   - Primary page builder for layout structure.
+   - Used for: Designing responsive grid layouts and visual components.
+
+3. PRO Elements
+   - Enables advanced widgets and theme builder features.
+   - Used for: Dynamic content insertion and advanced styling options.
+
+4. SeedProd
+   - Landing Page & Maintenance Mode builder.
+   - Used for: Creating the "Coming Soon" page during development.
+
+---
+CONTENT MANAGEMENT
+---
+5. Custom Post Type UI (CPT UI)
+   - Admin panel for registering custom post types.
+   - Used for: Creating separate sections for "Legal Services" and "Team Members" to keep them distinct from standard blog posts.
+
+---
+PERFORMANCE & SECURITY
+---
+6. LWS Hide Login
+   - Security tool to mask the default /wp-admin URL.
+   - Used for: Preventing brute-force attacks on the admin panel.
+
+7. LWS Optimize (All-in-One Speed Booster)
+   - Caching and minification engine.
+   - Used for: Minifying CSS/JS and improving Core Web Vitals scores.
+
+8. LWS Cleaner & Tools
+   - Database maintenance utility.
+   - Used for: Keeping the database lean by removing post revisions and spam.
+
+---
+SEO & ANALYTICS
+---
+9. Yoast SEO
+   - Search Engine Optimization suite.
+   - Used for: XML Sitemaps, meta tags, and readability analysis.
+
+10. Site Kit by Google
+    - Official Google dashboard integration.
+    - Used for: Connecting Google Analytics and Search Console directly to the WP Admin.
+
+11. CookieYes | GDPR Cookie Consent
+    - Compliance tool.
+    - Used for: Managing cookie consent banners in adherence to EU/GDPR laws.
